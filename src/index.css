@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .dark .bg-gray-50 {
+    background-color: rgb(15 23 42) !important;
+  }
+
+  .dark .bg-white {
+    background-color: rgb(30 41 59) !important;
+  }
+
+  .dark .bg-gray-100 {
+    background-color: rgb(51 65 85) !important;
+  }
+
+  .dark .bg-emerald-50 {
+    background-color: rgb(6 78 59 / 0.45) !important;
+  }
+
+  .dark .bg-amber-50 {
+    background-color: rgb(120 53 15 / 0.45) !important;
+  }
+
+  .dark .bg-blue-50 {
+    background-color: rgb(30 58 138 / 0.45) !important;
+  }
+
+  .dark .bg-purple-50 {
+    background-color: rgb(88 28 135 / 0.45) !important;
+  }
+
+  .dark .border-gray-100,
+  .dark .border-gray-200 {
+    border-color: rgb(51 65 85) !important;
+  }
+
+  .dark .text-gray-900 {
+    color: rgb(248 250 252) !important;
+  }
+
+  .dark .text-gray-800,
+  .dark .text-gray-700,
+  .dark .text-gray-600 {
+    color: rgb(203 213 225) !important;
+  }
+
+  .dark .text-gray-500,
+  .dark .text-gray-400 {
+    color: rgb(148 163 184) !important;
+  }
+
+  .dark input,
+  .dark select,
+  .dark textarea {
+    background-color: rgb(15 23 42) !important;
+    border-color: rgb(71 85 105) !important;
+    color: rgb(248 250 252) !important;
+  }
+
+  .dark input::placeholder,
+  .dark textarea::placeholder {
+    color: rgb(100 116 139) !important;
+  }
+}
